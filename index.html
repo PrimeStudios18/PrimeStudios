@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prime Studios</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<script>
+function openForm(){
+    document.getElementById("orderModal").style.display = "flex";
+}
+
+function closeForm(){
+    document.getElementById("orderModal").style.display = "none";
+}
+</script>
+
+<body>
+
+<nav class="navbar">
+    <div class="logo">PRIME STUDIOS</div>
+
+    <div class="nav-links">
+        <a href="#pricing">Pricing</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+
+    <h1>PRIME STUDIOS</h1>
+
+    <p>
+        Professional thumbnail design service for creators who want more clicks,
+        better CTR and viral growth on YouTube.
+    </p>
+
+    <a class="btn" onclick="openForm()">PLACE ORDER</a>
+
+</div>
+
+<!-- PRICING -->
+<section id="pricing">
+
+    <h2 class="pricing-title">Our Pricing Plans</h2>
+
+    <p class="pricing-subtitle">
+        Choose the package that best fits your content creation needs.
+    </p>
+
+    <div class="pricing-cards">
+
+        
+
+        <div class="card">
+    <h3>BASIC</h3>
+    <h1 onclick="window.location.href='basic.html'" style="cursor:pointer;">
+        ₹100
+    </h1>
+
+ </div> 
+
+        <div class="card featured" onclick="window.location.href='pro.html'" style="cursor:pointer;">
+    <h3>PRO</h3>
+    <h1>₹250</h1>
+</div>
+
+        <div class="card" onclick="window.location.href='advanced.html'" style="cursor:pointer;">
+    <h3>ADVANCED</h3>
+    <h1>₹500</h1>
+</div>
+
+    </div>
+
+</section>
+
+<!-- PORTFOLIO -->
+<section id="portfolio">
+
+    <h2 class="portfolio-title">Our Work</h2>
+
+    <p class="portfolio-subtitle">
+        Some of our best thumbnail designs created for creators.
+    </p>
+
+    <div class="portfolio-grid">
+
+        <div class="work">
+    <img src="thumbnail1.jpg" alt="Thumbnail 1">
+</div>
+        <div class="work">
+    <img src="thumbnail2.jpg" alt="Thumbnail 2">
+</div>
+        <div class="work">
+    <img src="thumbnail3.jpg" alt="Thumbnail 3">
+</div>
+        <div class="work">
+    <img src="thumbnail4.jpg" alt="Thumbnail 4">
+</div>
+
+    </div>
+
+</section>
+
+<section id="testimonials">
+
+    <h2 class="pricing-title">What Our Clients Say</h2>
+
+    <p class="pricing-subtitle">
+        Trusted by creators who want eye-catching thumbnails.
+    </p>
+
+    <div class="pricing-cards">
+
+        <div class="card">
+            <h3>⭐⭐⭐⭐⭐</h3>
+            <p>"Amazing thumbnail! CTR increased a lot. Highly recommended."</p>
+            <br>
+            <strong>- YouTube Creator</strong>
+        </div>
+
+        <div class="card featured">
+            <h3>⭐⭐⭐⭐⭐</h3>
+            <p>"Fast delivery and exactly what I wanted. Great work!"</p>
+            <br>
+            <strong>- Gaming Creator</strong>
+        </div>
+
+        <div class="card">
+            <h3>⭐⭐⭐⭐⭐</h3>
+            <p>"Professional quality thumbnails at a great price."</p>
+            <br>
+            <strong>- Content Creator</strong>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CONTACT -->
+ </section>
+
+<!-- WHY CHOOSE PRIME STUDIOS -->
+<section id="why">
+
+    <h2 class="pricing-title">Why Choose Prime Studios?</h2>
+
+    <p class="pricing-subtitle">
+        We create thumbnails that are designed to increase clicks and make your videos stand out.
+    </p>
+
+    <div class="pricing-cards">
+
+        <div class="card">
+            <h3>⚡ Fast Delivery</h3>
+            <p>Get your thumbnail delivered within 24 hours.</p>
+        </div>
+
+        <div class="card featured">
+            <h3>🎯 High CTR Design</h3>
+            <p>Designed to attract more viewers and improve click-through rate.</p>
+        </div>
+
+        <div class="card">
+            <h3>💬 Unlimited Support</h3>
+            <p>Need changes? We provide revisions until you're satisfied.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+    <h2 class="contact-title">Get In Touch</h2>
+
+    <p class="contact-subtitle">
+        Want a custom thumbnail? Join Discord or YouTube.
+    </p>
+
+    <div class="contact-box">
+
+        <a href="https://discord.gg/EJUK3DzsU" target="_blank" class="contact-btn discord">
+            Join Discord
+        </a>
+
+        <a href="https://youtube.com/@notsilentxd" target="_blank" class="contact-btn youtube">
+            YouTube Channel
+        </a>
+
+    </div>
+
+</section>
+
+</body>
+</html>
+
+<div id="orderModal" class="modal">
+
+    <div class="modal-box">
+
+        <span class="close" onclick="closeForm()">×</span>
+
+        <h2>🚀 Start Your Order</h2>
+
+        <input type="text" placeholder="Full Name">
+
+        <input type="text" placeholder="Discord Username">
+
+        <select>
+            <option>Select Your Package</option>
+            <option>Basic - ₹100</option>
+            <option>Pro - ₹250</option>
+            <option>Advanced - ₹500</option>
+        </select>
+
+        <textarea placeholder="Video Title, Thumbnail Text, Style, and Requirements"></textarea>
+
+        <button type="button" onclick="sendOrder()">Submit Order</button>
+
+        <p class="order-note">
+            After submitting, join our Discord server to complete payment and discuss your thumbnail.
+        </p>
+
+    </div>
+
+</div>
+
+<script>
+function sendOrder() {
+
+    let name = document.querySelector('input[placeholder="Full Name"]').value;
+    let discord = document.querySelector('input[placeholder="Discord Username"]').value;
+    let package = document.querySelector('select').value;
+    let req = document.querySelector('textarea').value;
+
+    let mailBody =
+`🚀 New Thumbnail Order
+
+👤 Name: ${name}
+🎮 Discord: ${discord}
+📦 Package: ${package}
+
+📝 Requirements:
+${req}`;
+
+    let gmailUrl =
+`https://mail.google.com/mail/?view=cm&fs=1&to=primestudios18@gmail.com&su=New Thumbnail Order&body=${encodeURIComponent(mailBody)}`;
+
+    window.open(gmailUrl, "_blank");
+}
+</script>
+
+</body>
+</html>
+<footer style="text-align:center; padding:40px; color:#aaa;">
+    © 2026 Prime Studios | All Rights Reserved
+</footer>
